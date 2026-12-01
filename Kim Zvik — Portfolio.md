@@ -4,7 +4,7 @@ Centralized vulnerability management and POA&M automation for FedRAMP environmen
 - [VANQUISH](#vanquish)
 
 Known Exploited Vulnerability (KEV) with Replit
-- [Replit KEV](https://github.com/kimzvikwu/replit-kev/README.md)
+- [Replit KEV](https://github.com/kimzvikwu/replitkev/README.md)
 
 Cloudflare Vulnerability Triage
 - [AI based triaged based on Cloudflare](https://github.com/kimzvikwu/cloudflarezero/blob/main/README.md)
