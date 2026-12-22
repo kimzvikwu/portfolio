@@ -12,6 +12,9 @@ Cloudflare Vulnerability Triage
 Vulnerability Consumer Score
 - [Score publicly traded companies on their vulnerabilities as a proportion of employees](https://github.com/kimzvikwu/vuln-consumer-score/blob/main/README.md)
 
+A Case for Breaking up Monolithic Code to Speed Up Incident Handling
+- [Breaking up the Monolith](https://github.com/kimzvikwu/breaking-up-the-monolith/blob/main/README.md)
+
 Presentations and Written Work
 - [Case Studies](#case-studies)
     - [Moving from FedRAMP High to IL5/6 and Air Gapped](https://github.com/kimzvikwu/tacticaledge/il5-security-presentation.md)
